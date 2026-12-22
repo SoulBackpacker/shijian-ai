@@ -34,4 +34,6 @@ npm start
 
 ### 更新公开版
 
-在 source 下运行 `node scripts/setup.mjs` 更新导读，运行 `npm run pages` 构建静态版。将 .pages 中的 index.html、assets 和 dispatches.json 复制到仓库根目录。发布前核对公开索引中的标题、短摘录和来源链接，切勿提交个人数据目录、密钥或阅读缓存。GitHub Pages 从 main 分支根目录发布。
+在 source 目录运行 `npm run release:pages`。命令会检查公开文件和动态字段，重新生成导读，执行内容测试、类型检查和两种构建，然后更新仓库根目录的站点文件与 release.json 校验清单。若增加了新类型的公开资源，请先核对并更新发布脚本的文件范围。
+
+核对变更后提交到 main。GitHub Pages 自动从该分支根目录发布。部署完成后运行 `npm run verify:pages`，逐一对比线上首页、脚本、样式、动态索引和版本清单。个人数据、模型凭据和阅读缓存不得提交。

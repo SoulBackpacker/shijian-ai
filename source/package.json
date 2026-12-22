@@ -9,7 +9,9 @@
     "pages": "vite build --mode pages --outDir .pages --emptyOutDir",
     "start": "node server/index.mjs",
     "sync": "node scripts/run-sync.mjs",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "release:pages": "node scripts/release-pages.mjs",
+    "verify:pages": "node scripts/release-pages.mjs verify"
   },
   "dependencies": {
     "lucide-react": "^0.511.0",
