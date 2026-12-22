@@ -1,3 +1,6 @@
+.mast-inner {gap:clamp(16px,3vw,54px)}
+.mast-nav {gap:clamp(15px,2.2vw,33px)}
+.research-shortcuts a:first-child {color:var(--accent)}
 .ref-head,.ref-head h2,.ref-line,.ref-head a,.ref-foot,.ref-foot a,.atlas-title,.atlas-title>a,.paths,.paths button,.band h2,.band button,.learn-progress,.learn-progress label,.learn-rail h2,.learn-rail button,.lesson-kicker,.lesson-kicker a,.primary-ref>div,.lesson footer,.lesson footer button,.learn-results,.learn-results button {display:flex;align-items:center;gap:7px}
 .refs {padding-top:26px}
 .all-refs {padding-top:0}
@@ -87,21 +90,27 @@
 .lesson .complete-step {color:white;background:var(--text-primary);border-radius:8px;padding:7px 15px}
 .lesson .complete-step[aria-pressed=true] {background:#176e69}
 @media(max-width:1150px){
+ .mast-inner {gap:20px}.mast-nav {gap:18px}
+ .mast .omnisearch {width:155px}
  .band {grid-template-columns:110px repeat(3,minmax(0,1fr));gap:25px}
  .band:before {left:102px}.band button {gap:7px;padding:7px 9px}
  .ref-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
  .refs:not(.all-refs) .ref:nth-child(3):last-child {grid-column:1/-1}
 }
 @media(max-width:1020px){
+ .mast .omnisearch {width:36px;justify-content:center;background:none;padding:0;margin:0}.mast .omnisearch span {display:none}
+ .mast-nav {gap:14px}.mast-nav a {font-size:14px}.mast-inner {gap:15px}
  .atlas {padding:17px 19px}.band {gap:18px;grid-template-columns:95px repeat(3,minmax(0,1fr))}
  .band:before {left:93px}.band button span {display:none}
  .learn-body {grid-template-columns:205px minmax(0,1fr)}.lesson {padding:22px}
 }
 @media(max-width:840px){
+ .wordmark span {display:none}
  .band button small {display:none}
  .learn-progress {gap:10px}.learn-progress progress {width:15vw}
 }
 @media(max-width:760px){
+ .mast-nav {gap:0}.mast-nav a {width:16.666%;font-size:11px}.wordmark span {display:inline}
  .atlas-title h1,.all-refs h1 {font-size:28px}.atlas-title p {font-size:13px;max-width:30em}.atlas-title {position:relative;display:block}
  .atlas-title>a {position:absolute;right:0;top:10px;font-size:13px}.atlas-title>a svg:first-child {display:none}
  .paths {gap:6px;margin:14px 0}.paths button {font-size:12px;padding:5px 10px;min-height:33px}
@@ -119,6 +128,7 @@
  .ref {padding:13px 14px}.ref h3 {font-size:15px}.refs:not(.all-refs) {padding-top:21px}
 }
 @media(max-width:380px){
+ .mast-nav a {font-size:10px}.atlas-title h1 {font-size:24px}.band button b {font-size:12px}
  .learn-progress progress {display:none}.learn-progress small {margin-left:auto}
 }
 @media (max-width:440px){
@@ -130,38 +140,3 @@
  .paths button {padding:4px 1px;justify-content:center;font-size:clamp(11px,3vw,12px)}
  .paths svg {display:none}
 }
-:root{--heading:"Songti SC","STSong","Noto Serif CJK SC",serif;--accent:#b34021;--accent-hover:#943616;--accent-border:#cc937c;--accent-soft:#f8eae0;--text-primary:#282620;--text-secondary:#54514a;--text-muted:#716c62;--bg-canvas:#fcfbf8;--bg-subtle:#efece5;--border-subtle:#e7e3da;--border-strong:#ddd8cc;--topbar-h:64px}
-*,*:before,*:after{box-sizing:border-box}
-body,h1,h2,h3,p{margin:0}
-body{background:var(--bg-canvas);color:var(--text-primary);font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
-a{color:inherit;text-decoration:none}
-button,input,select{font:inherit;color:inherit}
-button,select{cursor:pointer}
-:focus-visible{outline:3px solid #298691;outline-offset:2px}
-main,nav{width:min(1160px,92%);margin:auto}
-.mast{background:var(--bg-canvas);border-bottom:1px solid var(--border-subtle);position:sticky;top:0;z-index:5}
-nav,nav a{display:flex;align-items:center;gap:clamp(21px,3vw,42px);height:var(--topbar-h)}
-nav a{gap:9px;font-size:15px;color:var(--text-secondary);font-weight:550}
-nav .logo{font:900 25px var(--heading);color:var(--text-primary);margin-right:1vw}
-nav a[aria-current],nav a:hover{color:var(--accent);box-shadow:inset 0 -3px var(--accent)}
-main{padding:32px 0 72px}
-.learn button{font-family:inherit}
-.learn-results:empty{display:none}
-.learn-results button,.learn-results button:hover,.guide-link{color:var(--accent)}
-.learn-results button{padding:6px 8px;background:var(--accent-soft);border-radius:6px;font-size:14px}
-dialog{margin:auto;color:inherit;border:0;border-radius:17px;width:min(680px,94%);max-height:88dvh;padding:0;overscroll-behavior:contain}
-dialog::backdrop{background:#1f1c1770}
-body:has(dialog[open]){overflow:hidden}
-dialog form{position:sticky;top:0;padding:11px 22px;background:#fff;text-align:right;border-bottom:1px solid var(--border-subtle)}
-dialog button{font-size:14px;border:0;border-radius:9px;padding:8px 12px;background:var(--bg-subtle)}
-dialog article{padding:22px clamp(19px,4vw,38px) 36px}
-dialog h2{font-size:25px;line-height:1.5;margin:10px 0}
-dialog h3{margin:24px 0 6px;font-size:17px}
-dialog p{font-size:16px;line-height:1.9;color:var(--text-secondary);margin:6px 0}
-dialog aside{background:#f7f4ed;padding:16px 18px;border-radius:10px;margin-top:19px}
-dialog aside h3{margin:0}
-dialog a{display:inline-block;color:var(--accent);font-size:14px;padding:10px 16px 6px 0}
-dialog a:hover,.ref>div a:hover{text-decoration:underline}
-.ref-head button{background:none;border:0;font-size:14px}
-.ref h3:after,.primary-ref h3:after{content:' →';color:var(--accent);white-space:nowrap}
-@media(max-width:760px){main{padding-top:22px}nav a{font-size:14px}nav .logo{font-size:22px}dialog h2{font-size:21px}.ref-filter input{grid-column:1/-1}.ref-filter select:last-child{grid-column:1/-1}.learn-rail select,.ref-filter :is(input,select),.learn-progress input{font-size:16px}}

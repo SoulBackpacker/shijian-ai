@@ -1,0 +1,10 @@
+**/node_modules/
+**/data/
+**/.env*
+**/dist/
+**/reading/
+**/.DS_Store
+**/.reader-cache/
+**/*.log
+**/__pycache__/
+**/.pages/
